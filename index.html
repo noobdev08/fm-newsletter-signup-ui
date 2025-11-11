@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+<body>
+  <main>
+    <section class="container">
+      <!-- Left Form-->
+      <div class="part-1">
+        <h1> Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul class="checks">
+          <li>Product discovery and building what matters</li>
+          <li> Measuring to ensure updates are a success</li>
+          <li>And much more!</li>
+        </ul>
+
+        <form class="my-form" novalidate>
+          <label for="email">Email address</label>
+          <span class="error-msg"></span>
+          <input type="email" id="email" placeholder="email@company.com">
+          <button id="btn">Subscribe to monthly newsletter</button>
+        </form>  
+      </div>
+
+      <!-- Right Image-->
+      <div class="part-2">
+        <picture>
+          <source srcset="./assets/images/illustration-sign-up-mobile.svg" media="(max-width: 768px)">
+          <img src="./assets/images/illustration-sign-up-desktop.svg" alt="Sign up illustration">
+        </picture>
+      </div>
+    </section>
+
+    <!-- Sucess-->
+    <section class="success">
+      <img src="./assets/images/icon-success.svg">
+      <h1>Thanks for subscribing!</h1>
+      <p class="email-msg"></p> 
+      <button class="dismiss">Dismiss message</button>
+    </section>
+
+  </main>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="github.com/noobdev08">noobdev08</a>.
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
